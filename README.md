@@ -149,7 +149,7 @@ ip addr show wlan0
 
 "关闭壁纸"会把 `config.json` 的 `wallpaper` 置为 `false`，回到桌面自带的深色底。
 
-> 只有配合 [CleanYourTV](https://github.com/) 这类支持自定义壁纸的桌面才有意义；用原厂桌面时这个页签不起作用。
+> 只有配合支持自定义壁纸的桌面（如开源的 CleanYourTV，Apple TV 风格）才有意义；用原厂桌面时这个页签不起作用。
 
 ### 桌面与精简
 
@@ -359,5 +359,5 @@ powershell -ExecutionPolicy Bypass -File TV装机助手.ps1 -SetHome gathin
 
 ## 致谢
 
-- [CleanYourTV](https://github.com/) — 提供了可自定义壁纸与配置的电视桌面
+- CleanYourTV — 一个开源的 Apple TV 风格电视桌面，提供了可自定义壁纸与配置的能力
 - Android `platform-tools`（adb）与 `aapt`
