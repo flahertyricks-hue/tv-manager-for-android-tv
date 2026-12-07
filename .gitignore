@@ -1,0 +1,19 @@
+# 本机私有文件，不要提交
+tvip.txt
+*.tsv
+
+# 本地可执行依赖
+adb.exe
+AdbWinApi.dll
+AdbWinUsbApi.dll
+aapt.exe
+aapt2.exe
+
+# 打包产物
+*.zip
+*.7z
+
+# 系统杂项
+Thumbs.db
+desktop.ini
+.DS_Store
